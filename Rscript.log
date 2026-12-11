@@ -1,0 +1,57 @@
+HR EMPLOYEE ENGAGEMENT ANALYSIS
+================================
+
+Dataset dimensions:
+[1] 311  36
+
+Missing values in selected variables:
+             Sex EngagementSurvey 
+               0                0 
+
+Sample sizes:
+Female: 176 
+Male: 135 
+
+DESCRIPTIVE STATISTICS
+======================
+  Gender Sample_Size     Mean Standard_Deviation
+1 Female         176 4.135057          0.7260209
+2   Male         135 4.077333          0.8679287
+RStudioGD 
+        2 
+RStudioGD 
+        2 
+
+WELCH TWO-SAMPLE T-TEST
+=======================
+
+	Welch Two Sample t-test
+
+data:  female and male
+t = 0.62336, df = 259.26, p-value = 0.5336
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ -0.1246221  0.2400691
+sample estimates:
+mean of x mean of y 
+ 4.135057  4.077333 
+
+
+HYPOTHESIS TEST DECISION
+========================
+Fail to reject the null hypothesis.
+P-value: 0.5335974 
+Significance level: 0.05
+
+Analysis completed successfully.
+ of x mean of y 
+ 4.135057  4.077333 
+
+
+HYPOTHESIS TEST DECISION
+========================
+Fail to reject the null hypothesis.
+P-value: 0.5335974 
+Significance level: 0.05
+
+Analysis completed successfully.
